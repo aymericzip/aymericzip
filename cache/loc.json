@@ -51,7 +51,7 @@
   "add": 1480,
   "commits": 16,
   "del": 468,
-  "total": 97
+  "total": 98
  },
  "aymericzip/benchmark-intl": {
   "add": 9145,
@@ -60,10 +60,10 @@
   "total": 3
  },
  "aymericzip/crm": {
-  "add": 45021,
-  "commits": 48,
-  "del": 5715,
-  "total": 48
+  "add": 45285,
+  "commits": 50,
+  "del": 5969,
+  "total": 50
  },
  "aymericzip/esbuild-fix-imports-plugin": {
   "add": 4687,
@@ -84,10 +84,10 @@
   "total": 15
  },
  "aymericzip/intlayer": {
-  "add": 38583699,
-  "commits": 7922,
-  "del": 32744848,
-  "total": 8219
+  "add": 38584350,
+  "commits": 7924,
+  "del": 32745084,
+  "total": 8221
  },
  "aymericzip/intlayer-adonis-template": {
   "add": 264,
@@ -336,10 +336,10 @@
   "total": 6
  },
  "aymericzip/intlayer-vite-vue-template": {
-  "add": 8905,
-  "commits": 28,
+  "add": 8906,
+  "commits": 29,
   "del": 8129,
-  "total": 28
+  "total": 29
  },
  "aymericzip/next-i18next-template": {
   "add": 23513,
