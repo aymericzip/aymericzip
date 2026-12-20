@@ -24,10 +24,10 @@
   "total": 3
  },
  "aymericzip/IDE": {
-  "add": 22970,
-  "commits": 55,
-  "del": 9282,
-  "total": 55
+  "add": 23628,
+  "commits": 56,
+  "del": 10574,
+  "total": 56
  },
  "aymericzip/ai-site": {
   "add": 125,
@@ -51,7 +51,7 @@
   "add": 1480,
   "commits": 16,
   "del": 468,
-  "total": 103
+  "total": 104
  },
  "aymericzip/benchmark-intl": {
   "add": 9145,
@@ -60,10 +60,10 @@
   "total": 3
  },
  "aymericzip/crm": {
-  "add": 45292,
-  "commits": 51,
-  "del": 6485,
-  "total": 51
+  "add": 48579,
+  "commits": 53,
+  "del": 8390,
+  "total": 53
  },
  "aymericzip/esbuild-fix-imports-plugin": {
   "add": 4687,
@@ -84,10 +84,10 @@
   "total": 15
  },
  "aymericzip/intlayer": {
-  "add": 38585419,
-  "commits": 7929,
-  "del": 32745539,
-  "total": 8233
+  "add": 39107368,
+  "commits": 7931,
+  "del": 33294285,
+  "total": 8234
  },
  "aymericzip/intlayer-adonis-template": {
   "add": 264,
@@ -282,10 +282,10 @@
   "total": 49
  },
  "aymericzip/intlayer-test-packages": {
-  "add": 3478,
-  "commits": 69,
-  "del": 2685,
-  "total": 69
+  "add": 3663,
+  "commits": 70,
+  "del": 2806,
+  "total": 70
  },
  "aymericzip/intlayer-vanilla-template": {
   "add": 7741,
