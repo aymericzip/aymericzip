@@ -51,7 +51,7 @@
   "add": 1480,
   "commits": 16,
   "del": 468,
-  "total": 106
+  "total": 107
  },
  "aymericzip/benchmark-intl": {
   "add": 9145,
@@ -84,46 +84,46 @@
   "total": 15
  },
  "aymericzip/intlayer": {
-  "add": 38914867,
-  "commits": 8020,
-  "del": 33264518,
-  "total": 8329
+  "add": 39336830,
+  "commits": 8153,
+  "del": 33477062,
+  "total": 8463
  },
  "aymericzip/intlayer-adonis-template": {
-  "add": 264,
-  "commits": 9,
-  "del": 15,
-  "total": 9
- },
- "aymericzip/intlayer-analog-template": {
-  "add": 13310,
-  "commits": 14,
-  "del": 58,
-  "total": 14
- },
- "aymericzip/intlayer-angular-19-template": {
-  "add": 4375,
-  "commits": 15,
-  "del": 3739,
-  "total": 15
- },
- "aymericzip/intlayer-angular-22-template": {
-  "add": 17196,
-  "commits": 12,
-  "del": 15922,
-  "total": 12
- },
- "aymericzip/intlayer-angular-template": {
-  "add": 36905,
+  "add": 292,
   "commits": 11,
-  "del": 16924,
+  "del": 43,
   "total": 11
  },
+ "aymericzip/intlayer-analog-template": {
+  "add": 27748,
+  "commits": 17,
+  "del": 549,
+  "total": 17
+ },
+ "aymericzip/intlayer-angular-19-template": {
+  "add": 19190,
+  "commits": 18,
+  "del": 4271,
+  "total": 18
+ },
+ "aymericzip/intlayer-angular-22-template": {
+  "add": 31841,
+  "commits": 15,
+  "del": 16933,
+  "total": 15
+ },
+ "aymericzip/intlayer-angular-template": {
+  "add": 63154,
+  "commits": 14,
+  "del": 48329,
+  "total": 14
+ },
  "aymericzip/intlayer-astro-template": {
-  "add": 20019,
-  "commits": 21,
-  "del": 18254,
-  "total": 22
+  "add": 35105,
+  "commits": 24,
+  "del": 20325,
+  "total": 25
  },
  "aymericzip/intlayer-backend-cron": {
   "add": 397,
@@ -132,22 +132,22 @@
   "total": 4
  },
  "aymericzip/intlayer-elysia-template": {
-  "add": 610,
-  "commits": 1,
-  "del": 0,
-  "total": 1
+  "add": 923,
+  "commits": 3,
+  "del": 194,
+  "total": 3
  },
  "aymericzip/intlayer-express-template": {
-  "add": 2781,
-  "commits": 11,
-  "del": 2664,
-  "total": 11
+  "add": 2797,
+  "commits": 13,
+  "del": 2677,
+  "total": 13
  },
  "aymericzip/intlayer-fastify-template": {
-  "add": 2373,
-  "commits": 13,
-  "del": 2248,
-  "total": 13
+  "add": 2390,
+  "commits": 15,
+  "del": 2263,
+  "total": 15
  },
  "aymericzip/intlayer-ghsa-4r22-cpmp-2m5v": {
   "add": 38510190,
@@ -162,88 +162,88 @@
   "total": 20
  },
  "aymericzip/intlayer-hono-template": {
-  "add": 122,
-  "commits": 10,
-  "del": 17,
-  "total": 10
+  "add": 151,
+  "commits": 12,
+  "del": 29,
+  "total": 12
  },
  "aymericzip/intlayer-htmx-template": {
-  "add": 339,
-  "commits": 1,
-  "del": 0,
-  "total": 1
+  "add": 414,
+  "commits": 6,
+  "del": 58,
+  "total": 6
  },
  "aymericzip/intlayer-lynx-template": {
-  "add": 12355,
-  "commits": 21,
-  "del": 10842,
-  "total": 21
+  "add": 12618,
+  "commits": 23,
+  "del": 11111,
+  "total": 23
  },
  "aymericzip/intlayer-next-14-template": {
-  "add": 29825,
-  "commits": 26,
-  "del": 29028,
-  "total": 26
+  "add": 44754,
+  "commits": 30,
+  "del": 29746,
+  "total": 30
  },
  "aymericzip/intlayer-next-15-template": {
-  "add": 124373,
-  "commits": 46,
-  "del": 123554,
-  "total": 46
+  "add": 139282,
+  "commits": 49,
+  "del": 124288,
+  "total": 49
  },
  "aymericzip/intlayer-next-16-template": {
-  "add": 22039,
-  "commits": 35,
-  "del": 21120,
-  "total": 35
+  "add": 36929,
+  "commits": 38,
+  "del": 21907,
+  "total": 38
  },
  "aymericzip/intlayer-next-no-lolale-path-template": {
-  "add": 870,
-  "commits": 16,
-  "del": 98,
-  "total": 16
+  "add": 1155,
+  "commits": 18,
+  "del": 404,
+  "total": 18
  },
  "aymericzip/intlayer-nuxt-3-template": {
-  "add": 28705,
-  "commits": 15,
-  "del": 27565,
-  "total": 15
+  "add": 28728,
+  "commits": 18,
+  "del": 27582,
+  "total": 18
  },
  "aymericzip/intlayer-nuxt-4-template": {
-  "add": 8568,
-  "commits": 15,
-  "del": 8183,
-  "total": 15
+  "add": 22392,
+  "commits": 18,
+  "del": 8525,
+  "total": 18
  },
  "aymericzip/intlayer-react-cra-template": {
-  "add": 42619,
-  "commits": 20,
-  "del": 38506,
-  "total": 20
+  "add": 43696,
+  "commits": 22,
+  "del": 39429,
+  "total": 22
  },
  "aymericzip/intlayer-react-native-template": {
-  "add": 95542,
-  "commits": 28,
-  "del": 84597,
-  "total": 28
+  "add": 96446,
+  "commits": 30,
+  "del": 85774,
+  "total": 30
  },
  "aymericzip/intlayer-react-router-v7-fs-routes-template": {
-  "add": 1393,
-  "commits": 19,
-  "del": 283,
-  "total": 19
+  "add": 15687,
+  "commits": 22,
+  "del": 1320,
+  "total": 22
  },
  "aymericzip/intlayer-react-router-v7-template": {
-  "add": 16922,
-  "commits": 24,
-  "del": 15804,
-  "total": 24
+  "add": 31205,
+  "commits": 27,
+  "del": 16852,
+  "total": 27
  },
  "aymericzip/intlayer-remix-3-template": {
-  "add": 2513,
-  "commits": 4,
-  "del": 707,
-  "total": 4
+  "add": 17608,
+  "commits": 10,
+  "del": 1868,
+  "total": 10
  },
  "aymericzip/intlayer-showcase": {
   "add": 16005,
@@ -258,100 +258,100 @@
   "total": 14
  },
  "aymericzip/intlayer-solid-start-template": {
-  "add": 2561,
-  "commits": 2,
-  "del": 0,
-  "total": 2
- },
- "aymericzip/intlayer-sveltekit-template": {
-  "add": 15071,
-  "commits": 16,
-  "del": 53,
-  "total": 16
- },
- "aymericzip/intlayer-tanstack-start-solid-template": {
-  "add": 2710,
-  "commits": 25,
-  "del": 1308,
-  "total": 25
- },
- "aymericzip/intlayer-tanstack-start-template": {
-  "add": 35328,
-  "commits": 49,
-  "del": 33561,
-  "total": 49
- },
- "aymericzip/intlayer-test-packages": {
-  "add": 3663,
-  "commits": 70,
-  "del": 2806,
-  "total": 70
- },
- "aymericzip/intlayer-vanilla-template": {
-  "add": 7741,
-  "commits": 1,
-  "del": 0,
-  "total": 1
- },
- "aymericzip/intlayer-vite-lit-template": {
-  "add": 1862,
-  "commits": 8,
-  "del": 521,
-  "total": 8
- },
- "aymericzip/intlayer-vite-preact-template": {
-  "add": 862,
-  "commits": 24,
-  "del": 335,
-  "total": 24
- },
- "aymericzip/intlayer-vite-react-cp": {
-  "add": 5637,
+  "add": 16726,
   "commits": 5,
-  "del": 24,
+  "del": 1820,
   "total": 5
  },
- "aymericzip/intlayer-vite-react-template": {
-  "add": 36383,
-  "commits": 47,
-  "del": 30771,
-  "total": 47
+ "aymericzip/intlayer-sveltekit-template": {
+  "add": 27748,
+  "commits": 19,
+  "del": 15019,
+  "total": 19
  },
- "aymericzip/intlayer-vite-solid-template": {
-  "add": 13128,
-  "commits": 18,
-  "del": 11547,
-  "total": 18
- },
- "aymericzip/intlayer-vite-svelte-template": {
-  "add": 676,
-  "commits": 18,
-  "del": 126,
-  "total": 18
- },
- "aymericzip/intlayer-vite-vanilla-template": {
-  "add": 814,
-  "commits": 6,
-  "del": 21,
-  "total": 6
- },
- "aymericzip/intlayer-vite-vue-template": {
-  "add": 8906,
+ "aymericzip/intlayer-tanstack-start-solid-template": {
+  "add": 16428,
   "commits": 29,
-  "del": 8129,
+  "del": 2443,
   "total": 29
  },
+ "aymericzip/intlayer-tanstack-start-template": {
+  "add": 49239,
+  "commits": 52,
+  "del": 35013,
+  "total": 52
+ },
+ "aymericzip/intlayer-test-packages": {
+  "add": 3665,
+  "commits": 71,
+  "del": 2808,
+  "total": 71
+ },
+ "aymericzip/intlayer-vanilla-template": {
+  "add": 13426,
+  "commits": 2,
+  "del": 6311,
+  "total": 2
+ },
+ "aymericzip/intlayer-vite-lit-template": {
+  "add": 16461,
+  "commits": 12,
+  "del": 1795,
+  "total": 12
+ },
+ "aymericzip/intlayer-vite-preact-template": {
+  "add": 14668,
+  "commits": 27,
+  "del": 763,
+  "total": 27
+ },
+ "aymericzip/intlayer-vite-react-cp": {
+  "add": 5652,
+  "commits": 7,
+  "del": 37,
+  "total": 7
+ },
+ "aymericzip/intlayer-vite-react-template": {
+  "add": 50431,
+  "commits": 50,
+  "del": 36224,
+  "total": 50
+ },
+ "aymericzip/intlayer-vite-solid-template": {
+  "add": 27378,
+  "commits": 21,
+  "del": 12508,
+  "total": 21
+ },
+ "aymericzip/intlayer-vite-svelte-template": {
+  "add": 13499,
+  "commits": 21,
+  "del": 560,
+  "total": 21
+ },
+ "aymericzip/intlayer-vite-vanilla-template": {
+  "add": 15234,
+  "commits": 9,
+  "del": 745,
+  "total": 9
+ },
+ "aymericzip/intlayer-vite-vue-template": {
+  "add": 22888,
+  "commits": 32,
+  "del": 8850,
+  "total": 32
+ },
  "aymericzip/next-i18next-template": {
-  "add": 23513,
-  "commits": 14,
-  "del": 14194,
-  "total": 14
+  "add": 28194,
+  "commits": 16,
+  "del": 19892,
+  "total": 16
  },
  "aymericzip/next-intl-template": {
-  "add": 27009,
-  "commits": 23,
-  "del": 17664,
-  "total": 23
+  "add": 32087,
+  "commits": 25,
+  "del": 23568,
+  "total": 25
  },
  "aymericzip/sagradafest": {
   "add": 0,
@@ -387,7 +387,7 @@
   "add": 0,
   "commits": 0,
   "del": 0,
-  "total": 1072
+  "total": 1077
  },
  "dospolov/trustmap-landing": {
   "add": 0,
