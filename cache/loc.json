@@ -51,7 +51,7 @@
   "add": 1480,
   "commits": 16,
   "del": 468,
-  "total": 109
+  "total": 110
  },
  "aymericzip/benchmark-intl": {
   "add": 9145,
@@ -84,10 +84,10 @@
   "total": 15
  },
  "aymericzip/intlayer": {
-  "add": 39629626,
-  "commits": 8501,
-  "del": 33664839,
-  "total": 8811
+  "add": 39656217,
+  "commits": 8549,
+  "del": 33777176,
+  "total": 8859
  },
  "aymericzip/intlayer-adonis-template": {
   "add": 340,
@@ -96,34 +96,34 @@
   "total": 13
  },
  "aymericzip/intlayer-analog-template": {
-  "add": 28002,
-  "commits": 22,
-  "del": 622,
-  "total": 22
- },
- "aymericzip/intlayer-angular-19-template": {
-  "add": 19418,
+  "add": 28022,
   "commits": 23,
-  "del": 4373,
+  "del": 635,
   "total": 23
  },
+ "aymericzip/intlayer-angular-19-template": {
+  "add": 19438,
+  "commits": 24,
+  "del": 4386,
+  "total": 24
+ },
  "aymericzip/intlayer-angular-22-template": {
-  "add": 32069,
-  "commits": 20,
-  "del": 17034,
-  "total": 20
+  "add": 32089,
+  "commits": 21,
+  "del": 17047,
+  "total": 21
  },
  "aymericzip/intlayer-angular-template": {
-  "add": 63375,
-  "commits": 19,
-  "del": 48419,
-  "total": 19
+  "add": 63395,
+  "commits": 20,
+  "del": 48432,
+  "total": 20
  },
  "aymericzip/intlayer-astro-template": {
-  "add": 35360,
-  "commits": 29,
-  "del": 20428,
-  "total": 30
+  "add": 35380,
+  "commits": 30,
+  "del": 20441,
+  "total": 31
  },
  "aymericzip/intlayer-backend-cron": {
   "add": 397,
@@ -180,22 +180,22 @@
   "total": 25
  },
  "aymericzip/intlayer-next-14-template": {
-  "add": 45031,
-  "commits": 38,
-  "del": 29902,
-  "total": 38
+  "add": 45051,
+  "commits": 39,
+  "del": 29915,
+  "total": 39
  },
  "aymericzip/intlayer-next-15-template": {
-  "add": 139558,
-  "commits": 57,
-  "del": 124443,
-  "total": 57
+  "add": 139578,
+  "commits": 58,
+  "del": 124456,
+  "total": 58
  },
  "aymericzip/intlayer-next-16-template": {
-  "add": 37207,
-  "commits": 46,
-  "del": 22052,
-  "total": 46
+  "add": 37227,
+  "commits": 47,
+  "del": 22065,
+  "total": 47
  },
  "aymericzip/intlayer-next-no-lolale-path-template": {
   "add": 1199,
@@ -210,10 +210,10 @@
   "total": 21
  },
  "aymericzip/intlayer-nuxt-4-template": {
-  "add": 22629,
-  "commits": 23,
-  "del": 8577,
-  "total": 23
+  "add": 22649,
+  "commits": 24,
+  "del": 8590,
+  "total": 24
  },
  "aymericzip/intlayer-react-cra-template": {
   "add": 43765,
@@ -222,28 +222,28 @@
   "total": 24
  },
  "aymericzip/intlayer-react-native-template": {
-  "add": 96682,
-  "commits": 32,
-  "del": 86395,
-  "total": 32
+  "add": 117216,
+  "commits": 35,
+  "del": 91465,
+  "total": 35
  },
  "aymericzip/intlayer-react-router-v7-fs-routes-template": {
-  "add": 15914,
-  "commits": 27,
-  "del": 1403,
-  "total": 27
+  "add": 15934,
+  "commits": 28,
+  "del": 1416,
+  "total": 28
  },
  "aymericzip/intlayer-react-router-v7-template": {
-  "add": 31437,
-  "commits": 32,
-  "del": 16939,
-  "total": 32
+  "add": 31457,
+  "commits": 33,
+  "del": 16952,
+  "total": 33
  },
  "aymericzip/intlayer-remix-3-template": {
-  "add": 17878,
-  "commits": 18,
-  "del": 2014,
-  "total": 18
+  "add": 17898,
+  "commits": 19,
+  "del": 2027,
+  "total": 19
  },
  "aymericzip/intlayer-showcase": {
   "add": 16005,
@@ -258,28 +258,28 @@
   "total": 15
  },
  "aymericzip/intlayer-solid-start-template": {
-  "add": 16980,
-  "commits": 10,
-  "del": 1930,
-  "total": 10
+  "add": 17000,
+  "commits": 11,
+  "del": 1943,
+  "total": 11
  },
  "aymericzip/intlayer-sveltekit-template": {
-  "add": 27984,
-  "commits": 24,
-  "del": 15097,
-  "total": 24
+  "add": 28004,
+  "commits": 25,
+  "del": 15110,
+  "total": 25
  },
  "aymericzip/intlayer-tanstack-start-solid-template": {
-  "add": 16654,
-  "commits": 34,
-  "del": 2510,
-  "total": 34
+  "add": 16674,
+  "commits": 35,
+  "del": 2523,
+  "total": 35
  },
  "aymericzip/intlayer-tanstack-start-template": {
-  "add": 49467,
-  "commits": 57,
-  "del": 35102,
-  "total": 57
+  "add": 49487,
+  "commits": 58,
+  "del": 35115,
+  "total": 58
  },
  "aymericzip/intlayer-test-packages": {
   "add": 3665,
@@ -294,16 +294,16 @@
   "total": 3
  },
  "aymericzip/intlayer-vite-lit-template": {
-  "add": 16718,
-  "commits": 17,
-  "del": 1894,
-  "total": 17
+  "add": 16738,
+  "commits": 18,
+  "del": 1907,
+  "total": 18
  },
  "aymericzip/intlayer-vite-preact-template": {
-  "add": 14904,
-  "commits": 32,
-  "del": 849,
-  "total": 32
+  "add": 14924,
+  "commits": 33,
+  "del": 862,
+  "total": 33
  },
  "aymericzip/intlayer-vite-react-cp": {
   "add": 5689,
@@ -312,34 +312,34 @@
   "total": 9
  },
  "aymericzip/intlayer-vite-react-template": {
-  "add": 50749,
-  "commits": 61,
-  "del": 36390,
-  "total": 61
+  "add": 50769,
+  "commits": 62,
+  "del": 36403,
+  "total": 62
  },
  "aymericzip/intlayer-vite-solid-template": {
-  "add": 27658,
-  "commits": 26,
-  "del": 12640,
-  "total": 26
- },
- "aymericzip/intlayer-vite-svelte-template": {
-  "add": 13754,
+  "add": 27678,
   "commits": 27,
-  "del": 692,
+  "del": 12653,
   "total": 27
  },
+ "aymericzip/intlayer-vite-svelte-template": {
+  "add": 13774,
+  "commits": 28,
+  "del": 705,
+  "total": 28
+ },
  "aymericzip/intlayer-vite-vanilla-template": {
-  "add": 15471,
-  "commits": 15,
-  "del": 832,
-  "total": 15
+  "add": 15491,
+  "commits": 16,
+  "del": 845,
+  "total": 16
  },
  "aymericzip/intlayer-vite-vue-template": {
-  "add": 23140,
-  "commits": 37,
-  "del": 8954,
-  "total": 37
+  "add": 23160,
+  "commits": 38,
+  "del": 8967,
+  "total": 38
  },
  "aymericzip/next-i18next-template": {
   "add": 28416,
