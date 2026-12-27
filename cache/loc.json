@@ -51,7 +51,7 @@
   "add": 1480,
   "commits": 16,
   "del": 468,
-  "total": 110
+  "total": 111
  },
  "aymericzip/benchmark-intl": {
   "add": 9145,
@@ -60,10 +60,10 @@
   "total": 3
  },
  "aymericzip/crm": {
-  "add": 48791,
-  "commits": 55,
-  "del": 8554,
-  "total": 55
+  "add": 49148,
+  "commits": 56,
+  "del": 8559,
+  "total": 56
  },
  "aymericzip/esbuild-fix-imports-plugin": {
   "add": 4687,
@@ -84,10 +84,10 @@
   "total": 15
  },
  "aymericzip/intlayer": {
-  "add": 39656217,
-  "commits": 8549,
-  "del": 33777176,
-  "total": 8859
+  "add": 39783400,
+  "commits": 8614,
+  "del": 33887235,
+  "total": 8924
  },
  "aymericzip/intlayer-adonis-template": {
   "add": 340,
