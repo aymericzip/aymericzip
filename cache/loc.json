@@ -51,7 +51,7 @@
   "add": 1480,
   "commits": 16,
   "del": 468,
-  "total": 116
+  "total": 117
  },
  "aymericzip/benchmark-intl": {
   "add": 9145,
@@ -84,10 +84,10 @@
   "total": 15
  },
  "aymericzip/intlayer": {
-  "add": 39899724,
-  "commits": 8799,
-  "del": 33930379,
-  "total": 9109
+  "add": 40413681,
+  "commits": 8815,
+  "del": 34460775,
+  "total": 9124
  },
  "aymericzip/intlayer-adonis-template": {
   "add": 342,
